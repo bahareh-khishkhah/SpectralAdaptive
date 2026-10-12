@@ -1,0 +1,13 @@
+PRE-SUBMISSION CHECKS
+Main paper pages: 7
+Standalone abstract pages: 1
+Abstract word count (split on whitespace): 218
+Figures: 5
+Tables: 1
+Reference count: 10
+Unique sensor indices matched: 256
+Median paired proxy gain: 3.061063 dB
+Improved channels: 248
+Spearman bandwidth vs adaptive upper cutoff: 0.665153
+Source data caveat: NO original raw_sensor_data_Linear_Top.csv available.
+MATLAB: static reviewed only, not run under MATLAB in this environment.

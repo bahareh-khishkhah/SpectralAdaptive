@@ -1,0 +1,5 @@
+parameter,spectral_feature,spearman_rho,interpretation
+adaptive_high_mhz,Bandwidth_MHz,0.6651530125879634,"descriptive spatial association, not independent replicate inference"
+adaptive_high_mhz,SpectralCentroid_MHz,0.4852143477606698,"descriptive spatial association, not independent replicate inference"
+adaptive_low_mhz,Bandwidth_MHz,-0.3702997842000792,"descriptive spatial association, not independent replicate inference"
+gain_vs_fixed_db,Bandwidth_MHz,-0.28528517040053014,"descriptive spatial association, not independent replicate inference"
