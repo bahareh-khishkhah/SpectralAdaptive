@@ -4,7 +4,7 @@
 
 The work joins (i) FFT/STFT characterization of *individual* photoacoustic array traces and (ii) a constrained, sensor-dependent adaptive band-pass search. The combined paper examines **how descriptors measured before filtering are associated with the bands selected by the algorithm**, rather than claiming that the FFT/STFT features were inputs to the feedback optimizer.
 
-## Reproduce the numbers and the new joint figure (no raw waveform needed)
+## Reproduce the numbers and the new joint figure
 
 From the repository root, in MATLAB:
 
